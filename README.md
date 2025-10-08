@@ -1,2 +1,76 @@
-# 111
-123
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>食譜搜尋器</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #fff8f0;
+    }
+    h1 {
+      text-align: center;
+      color: #ff6347;
+    }
+    #search-container {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    input[type="text"] {
+      padding: 10px;
+      width: 250px;
+      font-size: 16px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      background-color: #ff6347;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      margin-left: 10px;
+    }
+    #results {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .meal-card {
+      width: 200px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 10px;
+      text-align: center;
+      background-color: #fff5f0;
+      box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+    }
+    .meal-card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .meal-card a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      color: white;
+      background-color: #ff6347;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>食譜搜尋器</h1>
+  <div id="search-container">
+    <input type="text" id="ingredient" placeholder="輸入食材，例如：chicken">
+    <button onclick="searchRecipes()">搜尋食譜</button>
+  </div>
+  <div id="results"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
